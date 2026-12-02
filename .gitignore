@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Playwright reports
+playwright-report/
+test-results/
+
+# Authentication and storage state
+playwright/.auth/
+
+# Logs and system files
+*.log
+.DS_Store
